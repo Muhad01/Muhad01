@@ -19,4 +19,4 @@ Reach me by [email](mailto:muhadsafdar26@gmail.com) or on [LinkedIn](https://www
 
 ## Stack
 
-TypeScript, Next.js, React, Node.js, Prisma, PostgreSQL, Python, Tailwind.
+TypeScript, Next.js, React, Node.js, Mongodb, PostgreSQL, Python, Tailwind.
