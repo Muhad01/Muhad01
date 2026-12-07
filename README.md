@@ -15,7 +15,7 @@ Reach me by [email](mailto:muhadsafdar26@gmail.com) or on [LinkedIn](https://www
 
 - **[HR Manager](https://github.com/Muhad01/hr_manager)**: HR system with attendance, leave, payroll and recruitment. Claude screens résumés against the job posting.
 - **[Browser for Blind](https://github.com/Muhad01/BrowserForBlind)**: a voice-controlled browser for blind users. You say what you want and an AI agent does the browsing. My final year project.
-- **[Ledger AI](https://github.com/Muhad01/Ledger-Ai)**: WRITE ONE LINE HERE
+- **[Indekun](https://github.com/Muhad01/Indekun)**: smart budget tracker.
 
 ## Stack
 
