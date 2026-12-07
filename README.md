@@ -9,7 +9,7 @@ Full-stack developer from Pakistan. I build web apps with Next.js and TypeScript
 
 Currently looking for remote full-stack or AI engineering roles.
 
-Reach me by [email](mailto:YOUR-EMAIL@example.com) or on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/), or see [my site](https://YOUR-PORTFOLIO-URL).
+Reach me by [email](mailto:muhadsafdar26@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/muhad01), or see [my site](https://YOUR-PORTFOLIO-URL).
 
 ## Projects
 
